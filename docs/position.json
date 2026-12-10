@@ -2,18 +2,15 @@
  "mmsi": "311000410",
  "incremental": false,
  "connected": true,
- "checkedAt": 1796848699826,
- "count": 170,
- "lastT": 1793598068591,
+ "checkedAt": 1796894908402,
+ "count": 171,
+ "lastT": 1796894766868,
  "latest": {
-  "t": 1793598068591,
-  "lat": -33.910198333333334,
-  "lon": 18.42634333333333,
+  "t": 1796894766868,
+  "lat": 22.295111666666667,
+  "lon": 114.16535666666667,
   "sog": 0,
-  "cog": 6.8
+  "cog": 76.4
  },
- "meta": {
-  "name": "WORLD ODYSSEY",
-  "destination": "MU PLU"
- }
+ "meta": {}
 }
